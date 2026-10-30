@@ -1,0 +1,87 @@
+modelRoles:
+  default: anthropic/claude-opus-5-5:high
+  smol: anthropic/claude-haiku-5-5
+  slow: anthropic/claude-fable-5-1:high
+  task: anthropic/claude-sonnet-5-5:medium
+retry:
+  fallbackChains:
+    default:
+      - opencode-go/glm-5.3:high
+    slow:
+      - opencode-go/glm-5.3:max
+    task:
+      - opencode-go/glm-5.3:low
+    smol:
+      - opencode-go/deepseek-v4.1-flash
+modelPresets:
+  anthropic:
+    modelRoles:
+      default: anthropic/claude-opus-5-5:high
+      smol: anthropic/claude-haiku-5-5
+      slow: anthropic/claude-fable-5-1:high
+      task: anthropic/claude-sonnet-5-5:medium
+  opencode:
+    modelRoles:
+      default: opencode-go/glm-5.3:high
+      smol: opencode-go/deepseek-v4.1-flash
+      slow: opencode-go/glm-5.3:max
+      task: opencode-go/glm-5.3:low
+symbolPreset: ascii
+composer:
+  shape: rail
+  tokenRate: true
+theme:
+  dark: dark-sakura
+setupVersion: 2
+title:
+  icons: boring
+expandThinkingBlocks: false
+hideThinkingBlock: true
+dev:
+  autoqaConsent: granted
+skills:
+  enableClaudeUser: true
+  ignoredSkills:
+    - built-in-browser
+    - chrome-browser
+    - computer-use
+    - docs
+    - google-workspace
+    - morning
+    - import-memory
+commands:
+  enableClaudeUser: true
+  enableOpencodeUser: true
+enabledProviders:
+  - claude
+  - opencode
+statusLine:
+  rightSegments:
+    - status
+    - session_name
+  preset: custom
+  leftSegments:
+    - pi
+    - vim
+    - model
+    - mode
+    - collab
+    - stream
+    - path
+    - git
+    - pr
+    - context_pct
+    - cost
+  segmentOptions:
+    model:
+      showThinkingLevel: true
+    path:
+      abbreviate: true
+      maxLength: 40
+      stripWorkPrefix: true
+    git:
+      showBranch: true
+      showStaged: true
+      showUnstaged: true
+      showUntracked: true
+  showHookStatus: false

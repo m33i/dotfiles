@@ -12,4 +12,7 @@ sudo apt install gnome-tweaks
 cp -r gnome/*@* ~/.local/share/gnome-shell/extensions/
 
 dconf load / < gnome/dconf-backup.ini
+
+## force Xorg (no Wayland), reboot after
+sudo cp gnome/custom.conf /etc/gdm3/custom.conf
 ```

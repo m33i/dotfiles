@@ -1,0 +1,31 @@
+onboarding = false
+
+[theme]
+name = "vesper"
+auto_switch = false
+
+[ui]
+# "dots" (default) animates while an agent works; "symbols" is static.
+status_indicators = "dots"
+
+[terminal]
+# New panes/tabs/spaces open in ~. Worktree spaces still open their root pane in the checkout.
+new_cwd = "home"
+
+[keys]
+# new_worktree is prefix+shift+g by default
+open_worktree = "prefix+shift+o"
+remove_worktree = "prefix+shift+k"
+
+# >>> herdr-subagents (rows fed by ~/.omp/agent/extensions/herdr-subagents.ts)
+[ui.sidebar.agents]
+rows = [
+  ["state_icon", "machine", "workspace", "tab"],
+  ["agent"],
+  ["$sub1", { token = "$sub1k", dim = true }, "$sub1d"],
+  ["$sub2", { token = "$sub2k", dim = true }, "$sub2d"],
+  ["$sub3", { token = "$sub3k", dim = true }, "$sub3d"],
+  ["$sub4", { token = "$sub4k", dim = true }, "$sub4d"],
+  [{ token = "$submore", dim = true }],
+]
+# <<< herdr-subagents

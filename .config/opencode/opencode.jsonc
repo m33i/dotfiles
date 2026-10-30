@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode-go/glm-5.3",
+  "small_model": "opencode-go/deepseek-v4.1-flash",
+  // ponytail always-on + its skills (same as Claude Code and OMP)
+  "plugin": ["@dietrichgebert/ponytail"],
+  // Claude-only skills: they need Claude's own tools
+  "permission": {
+    "skill": {
+      "built-in-browser": "deny",
+      "chrome-browser": "deny",
+      "computer-use": "deny",
+      "docs": "deny",
+      "google-workspace": "deny",
+      "morning": "deny",
+      "import-memory": "deny"
+    }
+  }
+}

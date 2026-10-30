@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=NVIDIA no flipping
+Exec=nvidia-settings -a AllowFlipping=0
+NoDisplay=true
