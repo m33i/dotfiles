@@ -1,0 +1,11 @@
+providers:
+   cohere:
+      baseUrl: https://api.cohere.com/v2
+      apiKey: CO_API_KEY # env var name; export CO_API_KEY=... (never commit the key)
+      models:
+         - id: cohere-transcribe-2.0-nano
+           name: Cohere Transcribe 2 Nano
+           api: openai-transcriptions
+         - id: cohere-transcribe-2.0
+           name: Cohere Transcribe 2
+           api: openai-transcriptions

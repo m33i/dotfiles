@@ -1,5 +1,5 @@
 [Desktop Entry]
 Type=Application
-Name=NVIDIA no flipping
-Exec=nvidia-settings -a AllowFlipping=0
+Name=NVIDIA no flipping + anti-tearing
+Exec=nvidia-anti-tearing
 NoDisplay=true

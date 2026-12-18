@@ -12,6 +12,10 @@ status_indicators = "dots"
 # New panes/tabs/spaces open in ~. Worktree spaces still open their root pane in the checkout.
 new_cwd = "home"
 
+[session]
+# Agents resume lazily on tab focus via ~/.config/herdr/lazy-resume (herdr plugin).
+resume_agents_on_restore = false
+
 [keys]
 # new_worktree is prefix+shift+g by default
 open_worktree = "prefix+shift+o"

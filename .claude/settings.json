@@ -20,7 +20,8 @@
   },
   "enabledPlugins": {
     "frontend-design@claude-plugins-official": true,
-    "ponytail@ponytail": true
+    "ponytail@ponytail": true,
+    "neon-postgres@neon": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -34,5 +35,10 @@
   "effortLevel": "high",
   "tui": "fullscreen",
   "theme": "dark-daltonized",
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "switchModelsOnFlag": true,
+  "statusLine": {
+    "type": "command",
+    "command": "npx --yes quotanerf hook claude-statusline"
+  }
 }

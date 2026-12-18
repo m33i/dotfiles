@@ -13,3 +13,12 @@ export NVM_DIR="$HOME/.nvm"
 
 # prompt
 export PS1='\[\e[38;5;219m\]\u@\h\[\e[0m\]:\[\e[38;5;85m\]\w\[\e[0m\]\$ '
+
+# pnpm
+export PNPM_HOME='/home/not/.local/share/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
+. "$HOME/.cargo/env"
